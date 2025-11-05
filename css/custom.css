@@ -1,0 +1,219 @@
+:root {
+  --primary-blue: #6495ed;
+  --dark-blue: #0077b6;
+  --darker-blue: #03045e;
+  --light-blue: #00b4d8;
+  --text-gray: #676262;
+  --bg-light: #f0f0f0;
+  --bg-dark: #0d1117;
+  --card-dark: #1f2937;
+  --border-dark: #334155;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/* === HERO IMAGE CIRCLE === */
+.hero-img-circle {
+  width: 320px;
+  height: 320px;
+}
+
+.hero-img-circle img {
+  transition: transform 0.5s ease;
+}
+
+.hero-img-circle:hover img {
+  transform: scale(1.2);
+}
+
+/* === NAVBAR === */
+.navbar {
+  transition: all 0.3s ease;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero-description {
+  color: var(--text-gray);
+  line-height: 1.8;
+}
+
+/* === BUTTONS === */
+.btn-hero {
+  background-color: var(--dark-blue);
+  border: 2px solid #fff;
+  transition: all 0.3s ease;
+}
+
+.btn-hero:hover {
+  background-color: #005fa3;
+  transform: translateY(-2px);
+}
+
+/* === SOCIAL ICONS === */
+.social-links a {
+  color: #007ced;
+  font-size: 24px;
+  transition: all 0.5s ease;
+  text-decoration: none;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+.form-control:focus {
+  border-color: var(--dark-blue);
+  box-shadow: 0 0 6px rgba(0, 119, 182, 0.3);
+}
+
+/* === FOOTER === */
+.footer-gradient {
+  background: linear-gradient(135deg, var(--dark-blue), var(--light-blue));
+}
+
+/* === THEME TOGGLE === */
+.theme-toggle-btn {
+  border: 2px solid rgba(100, 149, 237, 0.4);
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle-btn:hover {
+  background: rgba(100, 149, 237, 0.1);
+  border-color: var(--primary-blue);
+  transform: scale(1.1);
+}
+
+/* === TOAST === */
+.toast-success {
+  background: linear-gradient(135deg, var(--dark-blue), var(--light-blue));
+}
+
+[data-bs-theme="dark"] {
+  background-color: var(--bg-dark);
+}
+
+[data-bs-theme="dark"] .navbar {
+  background-color: var(--bg-dark) !important;
+}
+
+[data-bs-theme="dark"] .navbar-brand {
+  color: #60a5fa !important;
+}
+
+[data-bs-theme="dark"] .nav-link {
+  color: #a3c9ff !important;
+}
+
+[data-bs-theme="dark"] .nav-link:hover {
+  color: #3b82f6 !important;
+}
+
+[data-bs-theme="dark"] .hero-section {
+  background-color: var(--bg-dark);
+}
+
+[data-bs-theme="dark"] .hero-subtitle {
+  color: #60a5fa;
+}
+
+[data-bs-theme="dark"] .hero-title {
+  color: #3b82f6;
+}
+
+[data-bs-theme="dark"] .hero-description {
+  color: #aab0b6;
+}
+
+[data-bs-theme="dark"] .btn-hero {
+  background-color: #3b82f6;
+  border-color: transparent;
+}
+
+[data-bs-theme="dark"] .btn-hero:hover {
+  background-color: #60a5fa;
+}
+
+[data-bs-theme="dark"] .contact-section {
+  background-color: var(--bg-dark);
+}
+
+[data-bs-theme="dark"] .contact-card {
+  background-color: var(--bg-dark) !important;
+  border-color: #1e3a8a !important;
+}
+
+[data-bs-theme="dark"] .contact-title {
+  color: #3b82f6;
+}
+
+[data-bs-theme="dark"] .contact-subtitle {
+  color: #aab0b6;
+}
+
+[data-bs-theme="dark"] .form-label {
+  color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .form-control {
+  background-color: var(--card-dark);
+  color: #f1f5f9;
+  border-color: var(--border-dark);
+}
+
+[data-bs-theme="dark"] .form-control::placeholder {
+  color: #999;
+}
+
+[data-bs-theme="dark"] .form-control:focus {
+  background-color: var(--card-dark);
+  color: #f1f5f9;
+  border-color: #3b82f6;
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.4);
+}
+
+[data-bs-theme="dark"] .footer-gradient {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+}
+
+[data-bs-theme="dark"] .theme-toggle-btn {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+[data-bs-theme="dark"] .theme-toggle-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(59, 130, 246, 0.4);
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+}
+
+[data-bs-theme="dark"] .theme-toggle-btn i {
+  color: #fff !important;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-img-circle {
+    width: 250px;
+    height: 250px;
+  }
+
+  .contact-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+}
